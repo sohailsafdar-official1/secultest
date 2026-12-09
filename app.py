@@ -1,6 +1,6 @@
 """A deliberately small Flask Task Management API for the Software Engineering Culture labs.
 
-Teaching note: tasks are stored in memory. Data is lost when the process restarts.
+Note: tasks are stored in memory. Data is lost when the process restarts.
 This keeps the example focused on engineering workflow; it is not production storage.
 """
 from flask import Flask, jsonify, request
